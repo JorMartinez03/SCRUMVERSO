@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="SCRUMVERSO - Metodologías ágiles y casos de éxito" />
+    <meta name="author" content="Eduardo" />
+    <meta name="generator" content="Astro v5.13.2" />
+    <title>SCRUMVERSO</title>
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/jumbotron/" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <meta name="theme-color" content="#712cf9" />
+    <style>
+        .bd-placeholder-img {
+            font-size: 1.125rem;
+            text-anchor: middle;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
+        }
+
+        @media (min-width: 768px) {
+            .bd-placeholder-img-lg {
+                font-size: 3.5rem;
+            }
+        }
+
+        .b-example-divider {
+            width: 100%;
+            height: 3rem;
+            background-color: #0000001a;
+            border: solid rgba(0, 0, 0, 0.15);
+            border-width: 1px 0;
+            box-shadow:
+                inset 0 0.5em 1.5em #0000001a,
+                inset 0 0.125em 0.5em #00000026;
+        }
+
+        .b-example-vr {
+            flex-shrink: 0;
+            width: 1.5rem;
+            height: 100vh;
+        }
+
+        .bi {
+            vertical-align: -0.125em;
+            fill: currentColor;
+        }
+
+        .nav-scroller {
+            position: relative;
+            z-index: 2;
+            height: 2.75rem;
+            overflow-y: hidden;
+        }
+
+        .nav-scroller .nav {
+            display: flex;
+            flex-wrap: nowrap;
+            padding-bottom: 1rem;
+            margin-top: -1px;
+            overflow-x: auto;
+            text-align: center;
+            white-space: nowrap;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .btn-bd-primary {
+            --bd-violet-bg: #712cf9;
+            --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+            --bs-btn-font-weight: 600;
+            --bs-btn-color: var(--bs-white);
+            --bs-btn-bg: var(--bd-violet-bg);
+            --bs-btn-border-color: var(--bd-violet-bg);
+            --bs-btn-hover-color: var(--bs-white);
+            --bs-btn-hover-bg: #6528e0;
+            --bs-btn-hover-border-color: #6528e0;
+            --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+            --bs-btn-active-color: var(--bs-btn-hover-color);
+            --bs-btn-active-bg: #5a23c8;
+            --bs-btn-active-border-color: #5a23c8;
+        }
+
+        .bd-mode-toggle {
+            z-index: 1500;
+        }
+
+        .bd-mode-toggle .bi {
+            width: 1em;
+            height: 1em;
+        }
+
+        .bd-mode-toggle .dropdown-menu .active .bi {
+            display: block !important;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <!-- Navbar -->
+            <nav class="navbar navbar-expand-lg navbar-auto bg-auto border-bottom m-0">
+                <!-- Usamos container-fluid con flexbox centrado -->
+                <div class="container-fluid d-flex justify-content-center">
+
+                    <!-- Logo -->
+                    <a class="navbar-brand d-flex align-items-center mx-3" href="../index.html">
+                        <img src="https://static.vecteezy.com/system/resources/previews/029/345/611/non_2x/beyond-the-horizo-emerging-tech-icon-vector.jpg"
+                            alt="Logo" width="40" height="40" class="me-2">
+                        <span class="fs-4">SCRUMVERSO</span>
+                    </a>
+
+                    <!-- Botón toggler -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Contenido colapsable -->
+                    <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+                        <!-- Quitamos me-auto y usamos mx-auto para centrar -->
+                        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="../index.html">Inicio</a>
+                            </li>
+
+                            <!-- Dropdown Metodologías -->
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Metodologías
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="../views/SCRUM.html">SCRUM</a></li>
+                                    <li><a class="dropdown-item" href="../views/DAS.html">DAS</a></li>
+                                    <li><a class="dropdown-item" href="../views/FDD.html">FDD</a></li>
+                                    <li><a class="dropdown-item" href="../views/MDSD.html">MDSD</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="../views/EXITOS.html">Éxitos</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+    </div>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        <section class="row py-5 px-5">
+            <section class="col-6">
+                <h2 class="text-center">¿Qué es?</h2>
+                <p>
+                    La metodología DAS (Distributed Agile Scrum) es una adaptación de Scrum diseñada específicamente
+                    para equipos que no están co-localizados, es decir, equipos distribuidos geográficamente (trabajo
+                    remoto o en diferentes oficinas). Su objetivo es aplicar los principios ágiles de Scrum, manteniendo
+                    la colaboración y la comunicación efectiva a pesar de la distancia.
+                </p>
+            </section>
+            <section class="col-6 text-center">
+                <h2><strong>DAS</strong></h2>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDBKSoqmvYV_P_Sh5qIRvryA4lTDXCmXg_ZA&s"
+                    alt="Imagen DAS" class="img-fluid mx-auto d-block mt-0" width="250" height="250">
+            </section>
+
+            <div class="row align-items-md-stretch">
+                <!-- Columna Principios -->
+                <div class="col-md-6">
+                    <div class="h-100 p-5 bg-body-tertiary border rounded-3">
+                        <h2 class="text-center">Características de la metodología</h2>
+                        <h2 class="text-center">DAS</h2>
+                        <p class="text-center">
+                            Las características del desarrollo adaptativo de software (DAS) incluyen:
+                        </p>
+
+                        <div class="text-center">
+                            <!-- Botón modal -->
+                            <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                                data-bs-target="#principiosModal">
+                                Conocer sus características.
+                            </button>
+                        </div>
+
+                        <!-- Modal -->
+                        <div class="modal fade" id="principiosModal" tabindex="-1"
+                            aria-labelledby="principiosModalLabel" aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+
+                                    <!-- Encabezado del modal -->
+                                    <div class="modal-header">
+                                        <h5 class="modal-title text-dark" id="principiosModalLabel">Características</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Cerrar"></button>
+                                    </div>
+
+                                    <!-- Cuerpo del modal -->
+                                    <div class="modal-body text-dark">
+                                        <ul>
+                                            <li><strong>Iterativo:</strong> Se basa en ciclos de especulación,
+                                                colaboración
+                                                y aprendizaje continuo, permitiendo un proceso de desarrollo flexible.
+                                            </li>
+                                            <li><strong>Centrado en la misión:</strong> La actividad de desarrollo está
+                                                alineada directamente con la misión del proyecto, evitando detalles
+                                                innecesarios.</li>
+                                            <li><strong>Colaboración:</strong> Fomenta la comunicación y el trabajo en
+                                                equipo para adaptarse a los cambios y necesidades del proyecto.</li>
+                                            <li><strong>aprendizaje continuo:</strong> Se basa en la retroalimentación y
+                                                la
+                                                mejora de cada iteración, permitiendo a los equipos aprender de los
+                                                errores.
+                                            </li>
+                                            <li><strong>Tolerencia al cambio:</strong> Es capaz de manejar cambios y
+                                                requisitos impredecibles, adaptándose a las circunstancias del proyecto.
+                                                Estas características hacen que el ASD sea una metodología valiosa para
+                                                proyectos complejos y dinámicos.</li>
+                                        </ul>
+                                    </div>
+
+                                    <!-- Pie del modal -->
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary"
+                                            data-bs-dismiss="modal">Cerrar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bootstrap JS al final del body -->
+                        <script
+                            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+                    </div>
+                </div>
+                <!-- Columna Historia -->
+                <div class="col-md-6">
+                    <div class="h-100 p-5 text-bg-dark rounded-3">
+                        <h2 class="text-center">Historia</h2>
+                        <p class="text-center">
+                            La metodología DAS, o Desarrollo Adaptativo de Software, fue propuesta por Jim Highsmith en
+                            1998
+                            como una técnica para construir software y sistemas complejos.
+                        </p>
+
+                        <div class="text-center">
+                            <!-- Botón modal -->
+                            <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                                data-bs-target="#historiaModal">
+                                Ver historia completa.
+                            </button>
+                        </div>
+
+                        <!-- Modal -->
+                        <div class="modal fade" id="historiaModal" tabindex="-1" aria-labelledby="historiaModalLabel"
+                            aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+
+                                    <!-- Encabezado del modal -->
+                                    <div class="modal-header text-dark">
+                                        <h5 class="modal-title" id="historiaModalLabel">Historia de DAS</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Cerrar"></button>
+                                    </div>
+
+                                    <!-- Cuerpo del modal -->
+                                    <div class="modal-body text-dark">
+                                        <p class="text-center"> Esta metodología se centra en la colaboración humana y
+                                            la
+                                            organización del equipo, y se basa en la adaptación continua a
+                                            circunstancias
+                                            cambiantes. El ciclo de vida del DAS se conforma de tres fases:
+                                            especulación,
+                                            colaboración y aprendizaje. En la fase de especulación, se inicia el
+                                            desarrollo
+                                            del proyecto, y en la fase de colaboración, se busca que el equipo se
+                                            comunique
+                                            y se integre completamente. La fase de aprendizaje permite mejorar el
+                                            entendimiento real sobre la tecnología y los procesos utilizados en el
+                                            proyecto.
+                                        </p>
+                                    </div>
+                                    <div class="text-center">
+                                        <img src="https://m.media-amazon.com/images/S/amzn-author-media-prod/93v8qthva4gmin2cou5f0t2a4h._SX150_CR0%2C0%2C150%2C150_.jpg"
+                                            alt="Imagen ejemplo" class="img-fluid" style="width:300px;">
+                                    </div>
+
+                                    <!-- Pie del modal -->
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary"
+                                            data-bs-dismiss="modal">Cerrar</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="container">
+                    <h2 class="text-center my-4">Fases</h2>
+
+                    <div class="row">
+
+                        <div class="col-md-4 text-center">
+                            <button class="btn btn-outline-primary w-100" data-bs-toggle="modal"
+                                data-bs-target="#modalEspecular">
+                                <img src="https://www.axondigital.mx/wp-content/uploads/2020/04/Personas-planeando-estrategia-digital.jpeg"
+                                    class="img-fluid mb-2" alt="Personas planeando">
+                                <h3 class="h5 mb-0">Especular (Speculate)</h3>
+                            </button>
+                        </div>
+
+                        <div class="col-md-4 text-center">
+                            <button class="btn btn-outline-success w-100" data-bs-toggle="modal"
+                                data-bs-target="#modalColaborar">
+                                <img src="https://i0.wp.com/syloper.com/wp-content/uploads/bump-collaboration-colleagues-1068523.jpg?w=1280&ssl=1"
+                                    class="img-fluid mb-2" alt="Manos unidas">
+                                <h3 class="h5 mb-0">Colaborar (Collaborate)</h3>
+                            </button>
+                        </div>
+
+                        <div class="col-md-4 text-center">
+                            <button class="btn btn-outline-warning w-100" data-bs-toggle="modal"
+                                data-bs-target="#modalAprender">
+                                <img src="https://www.icasas.mx/noticias/wp-content/uploads/2019/03/oficina-dia-diversion-1024x683.jpg"
+                                    class="img-fluid mb-2" alt="Persona trabajando en laptop">
+                                <h3 class="h5 mb-0">Aprender (Learn)</h3>
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="modal fade" id="modalEspecular" tabindex="-1" aria-labelledby="modalEspecularLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="modalEspecularLabel">Especular (Speculate).</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Cerrar"></button>
+                            </div>
+                            <div class="modal-body">
+                                <p>En lugar de una planificación rígida y detallada, esta fase acepta la incertidumbre.
+                                    Se
+                                    define el marco temporal del proyecto y se establecen los objetivos de la primera
+                                    iteración, asignando la funcionalidad a desarrollar en ese ciclo.</p>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal fade" id="modalColaborar" tabindex="-1" aria-labelledby="modalColaborarLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="modalColaborarLabel">Colaborar (Collaborate).</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Cerrar"></button>
+                            </div>
+                            <div class="modal-body">
+                                <p>Esta fase se centra en el trabajo en equipo, la comunicación abierta y la confianza
+                                    entre
+                                    todos los miembros (desarrolladores, usuarios, stakeholders). El equipo trabaja
+                                    conjuntamente para construir los componentes del software.</p>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal fade" id="modalAprender" tabindex="-1" aria-labelledby="modalAprenderLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-dialog-centered">
+                        <div class="modal-content">
+                            <div class="modal-header">
+                                <h5 class="modal-title" id="modalAprenderLabel">Aprender (Learn).</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Cerrar"></button>
+                            </div>
+                            <div class="modal-body">
+                                <p>Aquí, el equipo revisa el incremento de software desarrollado al final de la
+                                    iteración.
+                                    Esta revisión incluye:
+                                <ul>
+                                    <li>Evaluación de la Calidad (criterios técnicos y de cliente).</li>
+                                    <li>Retroalimentación del Usuario (lo que permite aprender de las falsas
+                                        suposiciones o
+                                        errores).</li>
+                                    <li>Revisión del Estado del Proyecto.</li>
+                                </ul>
+                                El aprendizaje de esta fase alimenta la Especulación del siguiente ciclo, permitiendo la
+                                adaptación constante a medida que el proyecto avanza.</p>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <footer class="py-5 text-center text-body-secondary bg-body-tertiary">
+                    <p class="mb-1">
+                        <strong>&copy; SCRUMVERSO, 2025</strong>
+                    </p>
+                    <p class="mb-2">
+                        El espacio donde las metodologías ágiles se convierten en prácticas claras, útiles y aplicables.
+                    </p>
+                    <p class="mb-0">
+                        Bogar Reyes, Jorge Martínez, Iván Silveira y Eduardo Sánchez
+                    </p>
+                    <p class="mb-0"><a href="#">Volver al Inicio</a></p>
+                    <p class="mb-0"><a href="../views/REFERENCIAS.html">Referencias</a></p>
+                </footer>
+    </main>
+    <script src="../assets/dist/js/bootstrap.bundle.min.js" class="astro-vvvwv3sm"></script>
+</body>
+
+</html>

@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="" />
+  <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <meta name="generator" content="Astro v5.13.2" />
+  <title>SCRUMVERSO</title>
+  <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/carousel/" />
+  <script src="../assets_inicio/js/color-modes.js"></script>
+  <link href="../assets_inicio/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <meta name="theme-color" content="#712cf9" />
+  <link href="../css/carousel.css" rel="stylesheet" />
+  <style>
+    .bd-placeholder-img {
+      font-size: 1.125rem;
+      text-anchor: middle;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      user-select: none;
+    }
+
+    @media (min-width: 768px) {
+      .bd-placeholder-img-lg {
+        font-size: 3.5rem;
+      }
+    }
+
+    .b-example-divider {
+      width: 100%;
+      height: 3rem;
+      background-color: #0000001a;
+      border: solid rgba(0, 0, 0, 0.15);
+      border-width: 1px 0;
+      box-shadow:
+        inset 0 0.5em 1.5em #0000001a,
+        inset 0 0.125em 0.5em #00000026;
+    }
+
+    .b-example-vr {
+      flex-shrink: 0;
+      width: 1.5rem;
+      height: 100vh;
+    }
+
+    .bi {
+      vertical-align: -0.125em;
+      fill: currentColor;
+    }
+
+    .nav-scroller {
+      position: relative;
+      z-index: 2;
+      height: 2.75rem;
+      overflow-y: hidden;
+    }
+
+    .nav-scroller .nav {
+      display: flex;
+      flex-wrap: nowrap;
+      padding-bottom: 1rem;
+      margin-top: -1px;
+      overflow-x: auto;
+      text-align: center;
+      white-space: nowrap;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .btn-bd-primary {
+      --bd-violet-bg: #712cf9;
+      --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+      --bs-btn-font-weight: 600;
+      --bs-btn-color: var(--bs-white);
+      --bs-btn-bg: var(--bd-violet-bg);
+      --bs-btn-border-color: var(--bd-violet-bg);
+      --bs-btn-hover-color: var(--bs-white);
+      --bs-btn-hover-bg: #6528e0;
+      --bs-btn-hover-border-color: #6528e0;
+      --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+      --bs-btn-active-color: var(--bs-btn-hover-color);
+      --bs-btn-active-bg: #5a23c8;
+      --bs-btn-active-border-color: #5a23c8;
+    }
+
+    .bd-mode-toggle {
+      z-index: 1500;
+    }
+
+    .bd-mode-toggle .bi {
+      width: 1em;
+      height: 1em;
+    }
+
+    .bd-mode-toggle .dropdown-menu .active .bi {
+      display: block !important;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-auto bg-auto border-bottom m-0">
+        <!-- Usamos container-fluid con flexbox centrado -->
+        <div class="container-fluid d-flex justify-content-center">
+
+          <!-- Logo -->
+          <a class="navbar-brand d-flex align-items-center mx-3" href="../index.html">
+            <img
+              src="https://static.vecteezy.com/system/resources/previews/029/345/611/non_2x/beyond-the-horizo-emerging-tech-icon-vector.jpg"
+              alt="Logo" width="40" height="40" class="me-2">
+            <span class="fs-4">SCRUMVERSO</span>
+          </a>
+
+          <!-- Botón toggler -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Contenido colapsable -->
+          <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+            <!-- Quitamos me-auto y usamos mx-auto para centrar -->
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="../index.html">Inicio</a>
+              </li>
+
+              <!-- Dropdown Metodologías -->
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Metodologías
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../views/SCRUM.html">SCRUM</a></li>
+                  <li><a class="dropdown-item" href="../views/DAS.html">DAS</a></li>
+                  <li><a class="dropdown-item" href="../views/FDD.html">FDD</a></li>
+                  <li><a class="dropdown-item" href="../views/MDSD.html">MDSD</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="../views/EXITOS.html">Éxitos</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+  </div>
+
+  <main>
+    <div class="container marketing">
+      <div class="row">
+        <div class="col-lg-3">
+          <img src="../img/Logos/apple.webp" alt="" class="bd-placeholder-img rounded-circle" height="140" width="140"
+            preserveAspectRatio="xMidYMid slice">
+
+          <title>Placeholder</title>
+          <rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+          </svg>
+          <h2 class="fw-normal">Apple</h2>
+          <p>
+            <a class="btn btn-secondary" href="#apple">Ver detalles &raquo;</a>
+          </p>
+        </div>
+        <!-- /.col-lg-4 -->
+        <div class="col-lg-3">
+
+          <img src="../img/Logos/american.webp" alt="" class="bd-placeholder-img rounded-circle" height="140"
+            width="140" preserveAspectRatio="xMidYMid slice">
+          <title>Placeholder</title>
+          <rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+          </svg>
+          <h2 class="fw-normal text-start">American Eaglea</h2>
+          <p>
+            <a class="btn btn-secondary" href="#american">Ver detalles &raquo;</a>
+          </p>
+        </div>
+        <div class="col-lg-3">
+          <img src="../img/Logos/R.jpeg" aria-label="Placeholder" class="bd-placeholder-img rounded-circle" height="140"
+            preserveAspectRatio="xMidYMid slice" role="img" width="140" xmlns="http://www.w3.org/2000/svg">
+          <title>Placeholder</title>
+          <rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+          </svg>
+          <h2 class="fw-normal">Redbull F1</h2>
+          <p>
+          </p>
+          <p>
+            <a class="btn btn-secondary" href="#Red">Ver detalles &raquo;</a>
+          </p>
+        </div>
+        <!-- /.col-lg-4 -->
+        <div class="col-lg-3">
+          <img src="../img/Logos/Ep.webp" aria-label="Placeholder" class="bd-placeholder-img rounded-circle"
+            height="140" preserveAspectRatio="xMidYMid slice" role="img" width="140" xmlns="http://www.w3.org/2000/svg">
+          <title>Placeholder</title>
+          <rect width="100%" height="100%" fill="var(--bs-secondary-color)"></rect>
+          </svg>
+          <h2 class="fw-normal">Electronic Arts</h2>
+          <p>
+            <a class="btn btn-secondary" href="#ea">Ver detalles &raquo;</a>
+          </p>
+        </div>
+        <!-- /.col-lg-4 -->
+      </div>
+      <!-- /.row -->
+      <!-- START THE FEATURETTES -->
+      <hr class="featurette-divider" />
+      <div class="row featurette">
+        <h2 class="featurette-heading fw-normal lh-1 text-center">
+          Éxitos
+        </h2>
+        <p class="lead text-center">
+          En este apartado se mostrarán ejemplos sobre casos de éxito de algunas empresas que mediante diferentes
+          metodologías lograron tener éxito en la industria, este apartado demostrará como las metodologías ágiles son
+          clave para un mejor desempeño en trabajos y en equipos.
+
+        </p>
+      </div>
+      <hr class="featurette-divider" />
+      <div class="row featurette">
+        <div class="col-md-7">
+          <section id="apple">
+            <h2 class="featurette-heading fw-normal lh-1">
+              Apple
+            </h2>
+            <p class="lead">
+              Apple ha aplicado metodologías ágiles como Design Thinking para revolucionar el diseño de productos,
+              logrando un éxito notable con el iPhone y otros dispositivos. Esta estrategia centrada en el usuario ha
+              sido clave en su crecimiento exponencial.
+            </p>
+            <h2 class="featurette-heading fw-normal lh-1">
+              Apple y el Design Thinking: una metodología ágil en acción.
+            </h2>
+
+            <div class="container text-center">
+              <div class="row">
+                <div class="col-sm-6 col-md-7">
+                  <p class="lead text-start">Apple no utiliza Scrum o Kanban de forma tradicional, pero ha adoptado
+                    Design Thinking, una metodología ágil centrada en el usuario, como pilar de su innovación. Este
+                    enfoque fue impulsado por Steve Jobs y el equipo de diseño liderado por Jony Ive, especialmente en
+                    el desarrollo del iPhone.</p>
+                </div>
+              </div>
+            </div>
+
+
+        </div>
+        <div class="col-md-5">
+          <img src="../img/XP_IMG/Captura de pantalla 2025-12-02 214051.png" alt=""
+            class="bd-placeholder-img bd-placeholder-img-lg featurette-image img-fluid mx-auto" height="500"
+            preserveAspectRatio="xMidYMid slice" role="img" width="500">
+          <title>Placeholder</title>
+
+          <rect width="100%" height="100%" fill="var(--bs-secondary-bg)"></rect>
+          <text x="50%" y="50%" fill="var(--bs-secondary-color)" dy=".3em">
+
+          </text>
+          </svg>
+        </div>
+
+        <div class="container text-center">
+          <div class="row align-items-start">
+            <div class="col">
+              <h2 class="featurette-heading fw-normal lh-1 text-start">
+                ¿Qué es el design thinking?
+              </h2>
+
+              <div class="container text-center">
+                <div class="row">
+                  <div class="col-sm-6 offset-sm-2 col-md-7 offset-md-0">
+                    <p class="lead text-start">Es una metodología ágil que se estructura en cinco fases.</p>
+                    <ul class="list-group">
+                      <li class="list-group-item">
+                        <p class="lead text-start">Empatizar: Comprender profundamente al usuario.</p>
+                      </li>
+                      <li class="list-group-item">
+                        <p class="lead text-start">Definir: Identificar problemas reales.</p>
+                      </li>
+                      <li class="list-group-item">
+                        <p class="lead text-start">Idear: Generar soluciones creativas.</p>
+                      </li>
+                      <li class="list-group-item">
+                        <p class="lead text-start">Prototipar: Construir versiones iniciales.</p>
+                      </li>
+                      <li class="list-group-item">
+                        <p class="lead text-start">Testear: Validar con usuarios reales.</p>
+                      </li>
+                    </ul>
+                    <p class="lead text-start">Apple aplicó este proceso para crear productos como el iPhone, iMac,
+                      MacBook, AirPods y Apple Watch, priorizando la experiencia del usuario sobre la tecnología.</p>
+                  </div>
+
+                  <div class="col">
+                    <h2 class="featurette-heading fw-normal lh-1">Resultados del enfoque ágil.</h2>
+                    <div class="list-group">
+                      <li class="list-group-item list-group-item-action list-group-item-info">
+                        <p class="lead text-start">Innovación constante: Apple se convirtió en líder del mercado gracias
+                          a productos que combinan diseño, funcionalidad y usabilidad.</p></a>
+                      <li class="list-group-item list-group-item-action list-group-item-info">
+                        <p class="lead text-start">Crecimiento exponencial: Pasó de estar en crisis en los años 90 a
+                          alcanzar una valoración de más de 3.9 billones de dólares en 2024.</p></a>
+                      <li class="list-group-item list-group-item-action list-group-item-info">
+                        <p class="lead text-start">Cultura de colaboración: Equipos multidisciplinarios trabajan en
+                          ciclos iterativos, con retroalimentación continua.</p></a>
+                      <li class="list-group-item list-group-item-action list-group-item-info">
+                        <p class="lead text-start">Adaptación al cambio: Apple responde rápidamente a nuevas necesidades
+                          del mercado, como lo hizo con el iPhone 16 y avances en inteligencia artificial.</p></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            </section>
+
+          </div>
+          <hr class="featurette-divider" />
+          <div class="row featurette">
+            <div class="col-md-7 order-md-2">
+              <section id="american">
+                <h2 class="featurette-heading fw-normal lh-1" id="American">
+                  American Eagle.
+                </h2>
+                <p class="lead text-start">
+                  Sus equipos que desarrollan y mantienen el sitio web (AEO.com), la aplicación móvil, y la experiencia
+                  de compra en línea. Este es el principal motor de la metodología ágil.
+                  <br><br>
+                  Dado que American Eagle es una gran corporación con muchos equipos de software trabajando en productos
+                  interconectados, no usarían solo Scrum en un solo equipo, sino un marco de Agilidad Escalada (Scaled
+                  Agile).
+                  <br>
+                  <li class="list-group-item list-group-item-action list-group-item-info">
+                    <p class="lead text-start">SAFe (Scaled Agile Framework) o LeSS (Large-Scale Scrum): Son frameworks
+                      que ayudan a múltiples equipos Scrum a trabajar de forma coordinada hacia objetivos estratégicos
+                      de toda la empresa (como la temporada de compras navideñas o el lanzamiento de una nueva línea de
+                      ropa).</p>
+                  </li>
+
+                </p>
+            </div>
+            </section>
+            <div class="col-md-5 order-md-1">
+
+              <img src="../img/Logos/american.webp" alt="" class="featurette-image img-fluid mx-auto" height="500"
+                preserveAspectRatio="xMidYMid slice" role="img" width="500">
+            </div>
+          </div>
+          <hr class="featurette-divider" />
+          <div class="row featurette">
+            <div class="col-md-7">
+              <section id="Red">
+                <h2 class="featurette-heading fw-normal lh-1" id="Redbull">
+                  Red Bull Formula 1.
+                </h2>
+                <p class="lead text-start">
+                  A diferencia de una empresa de desarrollo de software pura como (EA o un banco), Red Bull es una
+                  empresa de bebidas, pero con una enorme infraestructura de Marketing Digital, Logística y Fórmulas 1
+                  (F1), donde la tecnología y el desarrollo de software son cruciales. El enfoque de Red Bull en
+                  tecnología se describe mejor como Híbrido y Pragmatista, con una fuerte inclinación hacia Agile y
+                  Scrum.
+                </p>
+                <br>
+                <div class="container">
+                  <div class="row justify-content-center g-3">
+                    <!-- Columna izquierda: ¿Cómo funciona? -->
+                    <div class="col-md-6">
+                      <div class="list-group">
+                        <li class="list-group-item list-group-item-action list-group-item-info">
+                          <p class="lead text-start">
+                            <strong>¿Cómo funciona?</strong><br>
+                            Scrum para el Desarrollo de Features: Los equipos utilizan Sprints
+                            (ciclos de 2-3 semanas) para implementar nuevas funcionalidades en sus plataformas digitales
+                            (por ejemplo, mejorar la experiencia de usuario al buscar videos en Red Bull TV).
+                          </p>
+                        </li>
+                      </div>
+                    </div>
+
+                    <!-- Columna derecha: Kanban para soporte -->
+                    <div class="col-md-6">
+                      <div class="list-group">
+                        <li class="list-group-item list-group-item-action list-group-item-info">
+                          <p class="lead text-start">
+                            <strong>Kanban para Soporte y Mantenimiento</strong><br>
+                            Probablemente usan Kanban para tareas de soporte, corrección de errores (bug fixing) y
+                            tareas con flujo
+                            de llegada constante e impredecible (como soporte a eventos en vivo). Esto permite una
+                            respuesta rápida
+                            sin la rigidez de un Sprint.
+                          </p>
+                        </li>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+            </div>
+
+            <div class="col-md-5">
+              <img src="../img/XP_IMG/inline-leadership-scrum-master-2-es-2x.avif" alt=""
+                class="featurette-image img-fluid mx-auto" height="500" preserveAspectRatio="xMidYMid slice" role="img"
+                width="500"> 
+            </div>
+          </div>
+          <hr class="featurette-divider" />
+        </div>
+        <div class="row featurette">
+          <div class="col-md-7 order-md-2">
+            <section id="ea">
+              <h2 class="featurette-heading fw-normal lh-1">
+                Electronic Arts.
+              </h2>
+            </section>
+            <p class="lead text-start">
+              Electronic Arts utiliza un marco ágil híbrido basado principalmente en Scrum para la gestión de tareas y
+              ciclos de desarrollo, complementado con prácticas de Extreme Programming (XP) para garantizar la
+              excelencia técnica y la calidad del código, como la Integración Continua y las pruebas automatizadas. Esta
+              estructura ágil se encaja dentro de un ciclo de producción a largo plazo definido por Hitos (Milestones)
+              para asegurar las fechas de lanzamiento del juego.
+            </p>
+            <p class="lead text-start">
+              Los equipos de ingeniería de software adoptan prácticas de XP para asegurar la calidad y la adaptación al
+              cambio en el código:
+            </p>
+            <li class="list-group-item list-group-item-action list-group-item-info">
+              <p class="lead text-start">Integración Continua (CI): El código se integra y prueba varias veces al día.
+                Esto es vital en juegos donde un error en el motor o en el rendering puede romper el trabajo de todos
+                los demás.</p></a>
+            <li class="list-group-item list-group-item-action list-group-item-info">
+              <p class="lead text-start">Pruebas Unitarias y Automatizadas: Se escriben pruebas antes (o junto con) la
+                funcionalidad. En EA, probar es crítico para la estabilidad en consolas y PC.</p></a>
+            <li class="list-group-item list-group-item-action list-group-item-info">
+              <p class="lead text-start">Programación en Parejas (Pair Programming): Se utiliza a menudo para tareas
+                complejas del motor o del gameplay principal, asegurando una transferencia de conocimiento rápida y
+                menos errores críticos.</p></a>
+          </div>
+
+          <div class="col-md-5 order-md-1">
+            <img src="../img/XP_IMG/XP-principles.webp" class="featurette-image img-fluid mx-auto" height="500"
+              preserveAspectRatio="xMidYMid slice" role="img" width="500" xmlns="http://www.w3.org/2000/svg">
+          </div>
+
+        </div>
+        <div class="row featurette">
+          <div class="col-md-7">
+            <p class="lead text-start">
+              Los equipos de ingeniería y gameplay adoptan la estructura de Scrum para los aspectos predecibles del
+              desarrollo:
+            </p>
+            <div class="list-group">
+              <li class="list-group-item list-group-item-action list-group-item-info">
+                <p class="lead text-start">Sprints: Ciclos de trabajo cortos (probablemente de 2 a 4 semanas) enfocados
+                  en entregar una característica de gameplay que se pueda jugar y probar (un Incremento).</p></a>
+              <li class="list-group-item list-group-item-action list-group-item-info">
+                <p class="lead text-start">Daily Scrums: Reuniones diarias cortas donde los desarrolladores, artistas y
+                  diseñadores se sincronizan.</p></a>
+              <li class="list-group-item list-group-item-action list-group-item-info">
+                <p class="lead text-start">Product Owner (PO): A menudo es el Diseñador Principal o el Director
+                  Creativo, quien prioriza el Product Backlog (la lista de características y contenido del juego).</p>
+                </a>
+            </div>
+
+          </div>
+
+          <div class="col-md-5">
+            <img src="../img/XP_IMG/Scurm-img.webp" alt="" class="featurette-image img-fluid mx-auto" height="500"
+              preserveAspectRatio="xMidYMid slice" role="img" width="500">
+          </div>
+        </div>
+      </div>
+      <footer class="py-5 text-center text-body-secondary bg-body-tertiary">
+        <p class="mb-1">
+          <strong>&copy; SCRUMVERSO, 2025</strong>
+        </p>
+        <p class="mb-2">
+          El espacio donde las metodologías ágiles se convierten en prácticas claras, útiles y aplicables.
+        </p>
+        <p class="mb-0">
+          Bogar Reyes, Jorge Martínez, Iván Silveira y Eduardo Sánchez
+        </p>
+        <p class="mb-0"><a href="#">Volver al Inicio</a></p>
+        <p class="mb-0"><a href="../views/REFERENCIAS.html">Referencias</a></p>
+      </footer>
+  </main>
+  <script src="../assets/dist/js/bootstrap.bundle.min.js" class="astro-vvvwv3sm"></script>
+</body>
+
+</html>

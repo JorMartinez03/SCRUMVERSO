@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="SCRUMVERSO - Metodologías ágiles y casos de éxito" />
+    <meta name="author" content="Jorge" />
+    <meta name="generator" content="Astro v5.13.2" />
+    <title>SCRUMVERSO</title>
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/jumbotron/" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <meta name="theme-color" content="#712cf9" />
+    <style>
+        .bd-placeholder-img {
+            font-size: 1.125rem;
+            text-anchor: middle;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
+        }
+
+        @media (min-width: 768px) {
+            .bd-placeholder-img-lg {
+                font-size: 3.5rem;
+            }
+        }
+
+        .b-example-divider {
+            width: 100%;
+            height: 3rem;
+            background-color: #0000001a;
+            border: solid rgba(0, 0, 0, 0.15);
+            border-width: 1px 0;
+            box-shadow:
+                inset 0 0.5em 1.5em #0000001a,
+                inset 0 0.125em 0.5em #00000026;
+        }
+
+        .b-example-vr {
+            flex-shrink: 0;
+            width: 1.5rem;
+            height: 100vh;
+        }
+
+        .bi {
+            vertical-align: -0.125em;
+            fill: currentColor;
+        }
+
+        .nav-scroller {
+            position: relative;
+            z-index: 2;
+            height: 2.75rem;
+            overflow-y: hidden;
+        }
+
+        .nav-scroller .nav {
+            display: flex;
+            flex-wrap: nowrap;
+            padding-bottom: 1rem;
+            margin-top: -1px;
+            overflow-x: auto;
+            text-align: center;
+            white-space: nowrap;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .btn-bd-primary {
+            --bd-violet-bg: #712cf9;
+            --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+            --bs-btn-font-weight: 600;
+            --bs-btn-color: var(--bs-white);
+            --bs-btn-bg: var(--bd-violet-bg);
+            --bs-btn-border-color: var(--bd-violet-bg);
+            --bs-btn-hover-color: var(--bs-white);
+            --bs-btn-hover-bg: #6528e0;
+            --bs-btn-hover-border-color: #6528e0;
+            --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+            --bs-btn-active-color: var(--bs-btn-hover-color);
+            --bs-btn-active-bg: #5a23c8;
+            --bs-btn-active-border-color: #5a23c8;
+        }
+
+        .bd-mode-toggle {
+            z-index: 1500;
+        }
+
+        .bd-mode-toggle .bi {
+            width: 1em;
+            height: 1em;
+        }
+
+        .bd-mode-toggle .dropdown-menu .active .bi {
+            display: block !important;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <!-- Navbar -->
+            <nav class="navbar navbar-expand-lg navbar-auto bg-auto border-bottom m-0">
+                <!-- Usamos container-fluid con flexbox centrado -->
+                <div class="container-fluid d-flex justify-content-center">
+
+                    <!-- Logo -->
+                    <a class="navbar-brand d-flex align-items-center mx-3" href="../index.html">
+                        <img src="https://static.vecteezy.com/system/resources/previews/029/345/611/non_2x/beyond-the-horizo-emerging-tech-icon-vector.jpg"
+                            alt="Logo" width="40" height="40" class="me-2">
+                        <span class="fs-4">SCRUMVERSO</span>
+                    </a>
+
+                    <!-- Botón toggler -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Contenido colapsable -->
+                    <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+                        <!-- Quitamos me-auto y usamos mx-auto para centrar -->
+                        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="../index.html">Inicio</a>
+                            </li>
+
+                            <!-- Dropdown Metodologías -->
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Metodologías
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="../views/SCRUM.html">SCRUM</a></li>
+                                    <li><a class="dropdown-item" href="../views/DAS.html">DAS</a></li>
+                                    <li><a class="dropdown-item" href="../views/FDD.html">FDD</a></li>
+                                    <li><a class="dropdown-item" href="../views/MDSD.html">MDSD</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="../views/EXITOS.html">Éxitos</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+    </div>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        <section class="row py-5 px-5">
+            <section class="col-6">
+                <h2 class="text-center">¿Qué es?</h2>
+                <p>
+                    Scrum es un marco de trabajo ágil a través del cual las personas pueden abordar problemas complejos
+                    adaptativos a la vez que se entregan productos de forma eficiente y creativa con el máximo valor.
+                    Así, Scrum es una metodología que ayuda a los equipos a colaborar y realizar un trabajo de alto
+                    impacto. La metodología Scrum proporciona un plan de valores, roles y pautas para ayudar a tu equipo
+                    a concentrarse en la iteración y la mejora continua en proyectos complejos. Por otra parte, deberás
+                    saber que en Scrum se trabaja con equipos pequeños multidisciplinares en ciclos iterativos centrados
+                    en el cliente y se crea un producto de forma incremental.
+                </p>
+            </section>
+            <section class="col-6">
+                <h2 class="text-center">SCRUM</h2>
+                <img src="https://www.doonamis.com/wp-content/uploads/2020/10/Metodologias-agiles-en-el-desarrollo-de-apps-scrum-scaled.jpg"
+                    alt="Imagen SCRUM" width="500" height="250">
+            </section>
+        </section>
+
+        <div class="row align-items-md-stretch">
+            <!-- Columna Principios -->
+            <div class="col-md-6">
+                <div class="h-100 p-5 bg-body-tertiary border rounded-3">
+                    <h2>Principios de la metodología</h2>
+                    <h2 class="text-center">SCRUM</h2>
+                    <p>
+                        La metodología Scrum se fundamenta en un conjunto de principios que guían el trabajo
+                        colaborativo y la entrega continua de valor. Estos principios promueven la transparencia, la
+                        inspección y la adaptación, asegurando que los equipos puedan responder de manera ágil a los
+                        cambios y mejorar constantemente sus procesos para alcanzar los objetivos del proyecto.
+                    </p>
+
+                    <div class="text-center">
+                        <!-- Botón modal -->
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#principiosModal">
+                            Conocer los principios.
+                        </button>
+                    </div>
+
+                    <!-- Modal -->
+                    <div class="modal fade" id="principiosModal" tabindex="-1" aria-labelledby="principiosModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+
+                                <!-- Encabezado del modal -->
+                                <div class="modal-header">
+                                    <h5 class="modal-title text-dark" id="principiosModalLabel">Principios de Scrum</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Cerrar"></button>
+                                </div>
+
+                                <!-- Cuerpo del modal -->
+                                <div class="modal-body text-dark">
+                                    <ul>
+                                        <li><strong>Control sobre el proceso empírico:</strong> Los equipos Scrum creen
+                                            en la transparencia, la inspección y la adaptación.</li>
+                                        <li><strong>Autoorganización:</strong> Aunque tu equipo Scrum tendrá roles y
+                                            reglas, cada miembro está facultado para asumir la responsabilidad de sus
+                                            tareas y su trabajo. La responsabilidad compartida produce equipos más
+                                            creativos y dinámicos.</li>
+                                        <li><strong>Colaboración:</strong> Tu equipo obtendrá los mejores resultados si
+                                            trabaja en conjunto durante y después del sprint de Scrum.</li>
+                                        <li><strong>Priorización basada en valores:</strong> El objetivo del sprint es
+                                            ofrecer el mayor valor comercial, dando prioridad al trabajo desde el inicio
+                                            del proceso.</li>
+                                        <li><strong>Duración limitada (timeboxing):</strong> Scrum establece actividades
+                                            basadas en tiempo, como el sprint, las reuniones diarias y la retrospectiva.
+                                            La duración limitada permite avanzar y mejorar continuamente.</li>
+                                        <li><strong>Desarrollo iterativo:</strong> El primer producto no será perfecto,
+                                            pero al construir de manera iterativa el equipo se adapta mejor a las
+                                            necesidades del cliente y mejora el resultado según el valor.</li>
+                                    </ul>
+                                </div>
+
+
+                                <!-- Pie del modal -->
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary"
+                                        data-bs-dismiss="modal">Cerrar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bootstrap JS al final del body -->
+                    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+                </div>
+            </div>
+            <!-- Columna Historia -->
+            <div class="col-md-6">
+                <div class="h-100 p-5 text-bg-dark rounded-3">
+                    <h2 class="text-center">Historia</h2>
+                    <p>
+                        SCRUM surgió en la década de 1990 como una respuesta a la necesidad de gestionar proyectos de
+                        software de manera más ágil y flexible. Inspirado en prácticas de trabajo colaborativo y en la
+                        idea de ciclos cortos de retroalimentación, se consolidó como un marco que promueve la
+                        adaptación continua, la transparencia y la entrega incremental de valor.
+                    </p>
+
+                    <div class="text-center">
+                        <!-- Botón modal -->
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#historiaModal">
+                            Ver historia completa.
+                        </button>
+                    </div>
+
+                    <!-- Modal -->
+                    <div class="modal fade" id="historiaModal" tabindex="-1" aria-labelledby="historiaModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+
+
+                                <!-- Encabezado del modal -->
+                                <div class="modal-header text-dark">
+                                    <h5 class="modal-title" id="historiaModalLabel">Historia del MDSD</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Cerrar"></button>
+                                </div>
+
+
+                                <!-- Cuerpo del modal -->
+                                <div class="modal-body text-dark">
+                                    <ul>
+                                        <li><strong>1986:</strong> Hirotaka Takeuchi e Ikujiro Nonaka publican en la
+                                            <em>Harvard Business Review</em> el artículo <em>El Nuevo Juego de
+                                                Desarrollo de Nuevos Productos</em>. Introducen el término “Scrum”,
+                                            tomado del rugby, para describir equipos que avanzan unidos y colaboran
+                                            pasando la “pelota” (el trabajo).
+                                        </li>
+
+                                        <li><strong>1993:</strong> Ken Schwaber y Jeff Sutherland desarrollan y
+                                            formalizan el proceso de Scrum como metodología de gestión de proyectos de
+                                            software.</li>
+
+                                        <li><strong>1995:</strong> Schwaber publica el primer informe detallado sobre
+                                            Scrum, coincidiendo con la aparición del <em>Manifiesto Ágil</em>. Se
+                                            consolida como un marco alternativo al modelo en cascada.</li>
+
+                                        <li><strong>Scrum vs. Cascada:</strong> El modelo en cascada organiza proyectos
+                                            en fases secuenciales. Scrum propone un enfoque flexible e iterativo, que
+                                            permite adaptarse a cambios y entregar valor continuo al cliente.</li>
+
+                                        <li><strong>Guía de Scrum:</strong> Schwaber y Sutherland mantienen un documento
+                                            actualizado periódicamente que describe la metodología y su aplicación
+                                            práctica. Su objetivo es fomentar que los equipos evalúen sus métodos de
+                                            trabajo y busquen mejora y evolución constantes.</li>
+                                    </ul>
+                                </div>
+
+                                <!-- Pie del modal -->
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary"
+                                        data-bs-dismiss="modal">Cerrar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna Valores -->
+            <div class="col-md-12 mt-4">
+                <div class="h-100 p-5 bg-light border rounded-3">
+
+                    <h2 class="text-center">Valores de Scrum</h2>
+
+                    <p class="text-center">
+                        Los valores de Scrum representan la base cultural y ética del marco ágil. Estos principios
+                        orientan la forma en que los equipos trabajan juntos, fomentando la confianza, el respeto y la
+                        transparencia. Gracias a ellos, los miembros del equipo pueden colaborar de manera efectiva,
+                        mantener el enfoque en los objetivos y asumir el compromiso de entregar valor continuo al
+                        cliente.
+                    </p>
+
+                    <div class="text-center">
+                        <!-- Botón para abrir el modal -->
+                        <button type="button" class="btn btn-primary mt-3" data-bs-toggle="modal"
+                            data-bs-target="#valoresModal">
+                            Ver valores completos
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Modal -->
+                <div class="modal fade" id="valoresModal" tabindex="-1" aria-labelledby="valoresModalLabel"
+                    aria-hidden="true">
+                    <div class="modal-dialog modal-lg">
+                        <div class="modal-content">
+
+                            <!-- Encabezado del modal -->
+                            <div class="modal-header">
+                                <h5 class="modal-title text-dark" id="valoresModalLabel">Valores de Scrum</h5>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Cerrar"></button>
+                            </div>
+
+                            <!-- Cuerpo del modal -->
+                            <div class="modal-body text-dark">
+                                <!-- Lista de valores de Scrum -->
+                                <ul class="fs-5">
+                                    <li><strong>Compromiso:</strong> El equipo Scrum es una unidad, y los miembros deben
+                                        confiar entre sí. Están comprometidos con el sprint durante su duración y
+                                        dedicados
+                                        a la mejora continua para encontrar la mejor solución.</li>
+                                    <li><strong>Valor:</strong> Durante un Scrum, el equipo puede encontrar problemas
+                                        difíciles que no tienen una respuesta exacta. Los equipos Scrum tienen el valor
+                                        de
+                                        hacer preguntas abiertas y difíciles y de responder con sinceridad para llegar a
+                                        la
+                                        mejor solución.</li>
+                                    <li><strong>Enfoque:</strong> Durante cualquier sprint, el equipo Scrum realiza
+                                        trabajos
+                                        extraídos de la lista de tareas pendientes del producto. Se centra en el trabajo
+                                        elegido para entregar resultados al final de cada sprint.</li>
+                                    <li><strong>Actitud receptiva:</strong> No todo irá sobre ruedas durante el Scrum.
+                                        Los
+                                        miembros deben estar abiertos a nuevas ideas y oportunidades que los ayuden a
+                                        aprender a nivel individual y a mejorar su producto o proceso.</li>
+                                    <li><strong>Respeto:</strong> La colaboración es clave para entender Scrum. Para
+                                        apoyar
+                                        la colaboración, los miembros deben respetarse entre sí, al Scrum Master y al
+                                        proceso Scrum.</li>
+                                </ul>
+                            </div>
+
+                            <!-- Pie del modal -->
+                            <div class="modal-footer">
+                                <!-- Botón para cerrar el modal -->
+                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <footer class="py-5 text-center text-body-secondary bg-body-tertiary">
+                <p class="mb-1">
+                    <strong>&copy; SCRUMVERSO, 2025</strong>
+                </p>
+                <p class="mb-2">
+                    El espacio donde las metodologías ágiles se convierten en prácticas claras, útiles y aplicables.
+                </p>
+                <p class="mb-0">
+                    Bogar Reyes, Jorge Martínez, Iván Silveira y Eduardo Sánchez
+                </p>
+                <p class="mb-0"><a href="#">Volver al Inicio</a></p>
+                <p class="mb-0"><a href="../views/REFERENCIAS.html">Referencias</a></p>
+            </footer>
+    </main>
+    <script src="../assets/dist/js/bootstrap.bundle.min.js" class="astro-vvvwv3sm"></script>
+</body>
+
+</html>

@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="SCRUMVERSO - Metodologías ágiles y casos de éxito" />
+  <meta name="author" content="Jorge" />
+  <meta name="generator" content="Astro v5.13.2" />
+  <title>SCRUMVERSO</title>
+  <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/jumbotron/" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <meta name="theme-color" content="#712cf9" />
+  <style>
+    .bd-placeholder-img {
+      font-size: 1.125rem;
+      text-anchor: middle;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      user-select: none;
+    }
+
+    @media (min-width: 768px) {
+      .bd-placeholder-img-lg {
+        font-size: 3.5rem;
+      }
+    }
+
+    .b-example-divider {
+      width: 100%;
+      height: 3rem;
+      background-color: #0000001a;
+      border: solid rgba(0, 0, 0, 0.15);
+      border-width: 1px 0;
+      box-shadow:
+        inset 0 0.5em 1.5em #0000001a,
+        inset 0 0.125em 0.5em #00000026;
+    }
+
+    .b-example-vr {
+      flex-shrink: 0;
+      width: 1.5rem;
+      height: 100vh;
+    }
+
+    .bi {
+      vertical-align: -0.125em;
+      fill: currentColor;
+    }
+
+    .nav-scroller {
+      position: relative;
+      z-index: 2;
+      height: 2.75rem;
+      overflow-y: hidden;
+    }
+
+    .nav-scroller .nav {
+      display: flex;
+      flex-wrap: nowrap;
+      padding-bottom: 1rem;
+      margin-top: -1px;
+      overflow-x: auto;
+      text-align: center;
+      white-space: nowrap;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .btn-bd-primary {
+      --bd-violet-bg: #712cf9;
+      --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+      --bs-btn-font-weight: 600;
+      --bs-btn-color: var(--bs-white);
+      --bs-btn-bg: var(--bd-violet-bg);
+      --bs-btn-border-color: var(--bd-violet-bg);
+      --bs-btn-hover-color: var(--bs-white);
+      --bs-btn-hover-bg: #6528e0;
+      --bs-btn-hover-border-color: #6528e0;
+      --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+      --bs-btn-active-color: var(--bs-btn-hover-color);
+      --bs-btn-active-bg: #5a23c8;
+      --bs-btn-active-border-color: #5a23c8;
+    }
+
+    .bd-mode-toggle {
+      z-index: 1500;
+    }
+
+    .bd-mode-toggle .bi {
+      width: 1em;
+      height: 1em;
+    }
+
+    .bd-mode-toggle .dropdown-menu .active .bi {
+      display: block !important;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-auto bg-auto border-bottom m-0">
+        <!-- Usamos container-fluid con flexbox centrado -->
+        <div class="container-fluid d-flex justify-content-center">
+
+          <!-- Logo -->
+          <a class="navbar-brand d-flex align-items-center mx-3" href="../index.html">
+            <img
+              src="https://static.vecteezy.com/system/resources/previews/029/345/611/non_2x/beyond-the-horizo-emerging-tech-icon-vector.jpg"
+              alt="Logo" width="40" height="40" class="me-2">
+            <span class="fs-4">SCRUMVERSO</span>
+          </a>
+
+          <!-- Botón toggler -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Contenido colapsable -->
+          <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+            <!-- Quitamos me-auto y usamos mx-auto para centrar -->
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="../index.html">Inicio</a>
+              </li>
+
+              <!-- Dropdown Metodologías -->
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Metodologías
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="../views/SCRUM.html">SCRUM</a></li>
+                  <li><a class="dropdown-item" href="../views/DAS.html">DAS</a></li>
+                  <li><a class="dropdown-item" href="../views/FDD.html">FDD</a></li>
+                  <li><a class="dropdown-item" href="../views/MDSD.html">MDSD</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="../views/EXITOS.html">Éxitos</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+  </div>
+
+  <!-- Contenido principal -->
+  <main class="container">
+    <section class="row py-5 px-5">
+      <section class="col-6 text-center">
+        <h2>MDSD</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOFkBV6AGhmjX5ZJKYTFjQqKd95Kx0_e1Fsw&s"
+          alt="Imagen MDSD">
+      </section>
+      <section class="col-6">
+        <h2 class="text-center">¿Qué es?</h2>
+        <p>
+          El Método de Desarrollo de Sistemas Dinámicos (MDSD) constituye un marco ágil que aplica los
+          principios ágiles de manera organizada, abarcando la totalidad del ciclo de vida de un proyecto.
+          DSDM pone un fuerte énfasis en la orientación a los objetivos de negocio, promueve activamente la colaboración
+          entre todos los interesados (stakeholders) y busca entregar valor de manera rápida y continua.
+          Para ello, se basa en fundamentos como la entrega iterativa y la construcción incremental del producto a
+          partir de una base de diseño robusta.
+        </p>
+      </section>
+    </section>
+
+    <div class="row align-items-md-stretch">
+      <!-- Columna Historia -->
+      <div class="col-md-6">
+        <div class="h-100 p-5 text-bg-dark rounded-3">
+          <h2 class="text-center">Historia</h2>
+          <p>
+            A lo largo de los años, el MDSD se ha consolidado como una metodología clave en ingeniería de software,
+            ofreciendo un enfoque que eleva el nivel de abstracción y permite transformar modelos en código ejecutable.
+            Su origen se remonta a la necesidad de enfrentar la creciente complejidad de los sistemas en las décadas de
+            1990 y 2000,
+            cuando investigadores y profesionales comenzaron a buscar alternativas más ágiles y automatizadas.
+          </p>
+          <!-- Botón modal -->
+          <div class="text-center">
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+              Ver historia completa.
+            </button>
+          </div>
+
+          <!-- Modal -->
+          <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+
+                <!-- Encabezado del modal -->
+                <div class="modal-header">
+                  <h5 class="modal-title text-dark" id="exampleModalLabel">Historia de MDSD</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+
+                <!-- Cuerpo del modal -->
+                <div class="modal-body text-dark">
+                  <p>
+                    • El desarrollo de software dirigido por modelos "MDSD"
+                    surge en los años 90-2000 como respuesta a la creciente
+                    complejidad del software.
+                  </p>
+                  <p>
+                    • Su idea central es usar modelos de alto nivel para describir sistemas,
+                    en lugar de depender solo del código.
+                  </p>
+                  <p>
+                    • Estos modelos se transforman automáticamente en código ejecutable,
+                    lo que reduce errores y aumenta la productividad.
+                  </p>
+                  <p>
+                    • Se consolidó en la academia y la industria como una metodología
+                    clave, influyendo en enfoques como la Modelo Driven Architecture (MDA).
+                  </p>
+                </div>
+
+                <!-- Pie del modal -->
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+
+              </div>
+            </div>
+          </div>
+
+          <!-- Bootstrap JS al final del body -->
+          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="h-100 p-5 bg-body-tertiary border rounded-3">
+          <h2 class="text-center">Características Clave del Método de Desarrollo de Sistemas Dinámicos</h2>
+          <h4 class="text-center">(MDSD)</h4>
+          <p>
+            El Método de Desarrollo de Sistemas Dinámicos (MDSD) se distingue por un conjunto de
+            características que lo convierten en un marco ágil y adaptable. Estas cualidades permiten
+            mejorar la colaboración, la flexibilidad y la entrega de software de manera eficiente.
+          </p>
+          <!-- Button trigger modal -->
+          <div class="text-center">
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#caracteristicasModal">
+              Ver características completas.
+            </button>
+          </div>
+
+          <!-- Modal -->
+          <div class="modal fade" id="caracteristicasModal" tabindex="-1" aria-labelledby="caracterisricasModalLabel"
+            aria-hidden="true">
+            <div class="modal-dialog">
+              <div class="modal-content">
+
+                <!-- Encabezado del modal -->
+                <div class="modal-header text-dark">
+                  <h5 class="modal-title" id="exampleModalLabel">Características del MDSD</h5>
+                  <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+
+                <!-- Cuerpo del modal -->
+                <div class="modal-body text-dark">
+                  <p><strong>• Orientación al negocio:</strong> Su objetivo principal es asegurar que los proyectos se
+                    alineen
+                    con los propósitos estratégicos de la organización y generen un valor empresarial tangible.
+                  </p>
+                  <p><strong>• Proceso iterativo y evolutivo:</strong> El sistema se desarrolla de forma incremental
+                    (paso a paso),
+                    garantizando que cada fase de trabajo aporte valor y cumpla con las expectativas del cliente.
+                  </p>
+                  <p><strong>• Colaboración de los interesados:</strong> Otorga gran imprtancia a la
+                    participación constante y activa de los usuarios y otras partes interesadas durante
+                    todo el proyecto.
+                  </p>
+                  <p><strong>• Estructura definida:</strong> A diferencia de otras metodologías ágiles más
+                    adaptables, MDSD ofrece un marco de trabajo más organizado y un conjunto de
+                    pricipios bien definidos para el desarrollo.
+                  </p>
+                  <p><strong>• Gestión integral del proyecto:</strong> Cubre no solo el desarrollo del producto,
+                    sino también aspectos cruciales de la gestión, como la planificación, el control de la calidad,
+                    la gestión de riesgos y la supervisión de costos.
+                  </p>
+                </div>
+
+                <!-- Pie del modal -->
+                <div class="modal-footer">
+                  <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer class="py-5 text-center text-body-secondary bg-body-tertiary">
+        <p class="mb-1">
+          <strong>&copy; SCRUMVERSO, 2025</strong>
+        </p>
+        <p class="mb-2">
+          El espacio donde las metodologías ágiles se convierten en prácticas claras, útiles y aplicables.
+        </p>
+        <p class="mb-0">
+          Bogar Reyes, Jorge Martínez, Iván Silveira y Eduardo Sánchez
+        </p>
+        <p class="mb-0"><a href="#">Volver al Inicio</a></p>
+        <p class="mb-0"><a href="../views/REFERENCIAS.html">Referencias</a></p>
+      </footer>
+  </main>
+  <script src="../assets/dist/js/bootstrap.bundle.min.js" class="astro-vvvwv3sm"></script>
+</body>
+
+</html>

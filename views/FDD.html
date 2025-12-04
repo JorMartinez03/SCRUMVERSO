@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="SCRUMVERSO - Metodologías ágiles y casos de éxito" />
+    <meta name="author" content="Eduardo" />
+    <meta name="generator" content="Astro v5.13.2" />
+    <title>SCRUMVERSO</title>
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/jumbotron/" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <meta name="theme-color" content="#712cf9" />
+    <style>
+        .bd-placeholder-img {
+            font-size: 1.125rem;
+            text-anchor: middle;
+            -webkit-user-select: none;
+            -moz-user-select: none;
+            user-select: none;
+        }
+
+        @media (min-width: 768px) {
+            .bd-placeholder-img-lg {
+                font-size: 3.5rem;
+            }
+        }
+
+        .b-example-divider {
+            width: 100%;
+            height: 3rem;
+            background-color: #0000001a;
+            border: solid rgba(0, 0, 0, 0.15);
+            border-width: 1px 0;
+            box-shadow:
+                inset 0 0.5em 1.5em #0000001a,
+                inset 0 0.125em 0.5em #00000026;
+        }
+
+        .b-example-vr {
+            flex-shrink: 0;
+            width: 1.5rem;
+            height: 100vh;
+        }
+
+        .bi {
+            vertical-align: -0.125em;
+            fill: currentColor;
+        }
+
+        .nav-scroller {
+            position: relative;
+            z-index: 2;
+            height: 2.75rem;
+            overflow-y: hidden;
+        }
+
+        .nav-scroller .nav {
+            display: flex;
+            flex-wrap: nowrap;
+            padding-bottom: 1rem;
+            margin-top: -1px;
+            overflow-x: auto;
+            text-align: center;
+            white-space: nowrap;
+            -webkit-overflow-scrolling: touch;
+        }
+
+        .btn-bd-primary {
+            --bd-violet-bg: #712cf9;
+            --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+            --bs-btn-font-weight: 600;
+            --bs-btn-color: var(--bs-white);
+            --bs-btn-bg: var(--bd-violet-bg);
+            --bs-btn-border-color: var(--bd-violet-bg);
+            --bs-btn-hover-color: var(--bs-white);
+            --bs-btn-hover-bg: #6528e0;
+            --bs-btn-hover-border-color: #6528e0;
+            --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+            --bs-btn-active-color: var(--bs-btn-hover-color);
+            --bs-btn-active-bg: #5a23c8;
+            --bs-btn-active-border-color: #5a23c8;
+        }
+
+        .bd-mode-toggle {
+            z-index: 1500;
+        }
+
+        .bd-mode-toggle .bi {
+            width: 1em;
+            height: 1em;
+        }
+
+        .bd-mode-toggle .dropdown-menu .active .bi {
+            display: block !important;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <!-- Navbar -->
+            <nav class="navbar navbar-expand-lg navbar-auto bg-auto border-bottom m-0">
+                <!-- Usamos container-fluid con flexbox centrado -->
+                <div class="container-fluid d-flex justify-content-center">
+
+                    <!-- Logo -->
+                    <a class="navbar-brand d-flex align-items-center mx-3" href="../index.html">
+                        <img src="https://static.vecteezy.com/system/resources/previews/029/345/611/non_2x/beyond-the-horizo-emerging-tech-icon-vector.jpg"
+                            alt="Logo" width="40" height="40" class="me-2">
+                        <span class="fs-4">SCRUMVERSO</span>
+                    </a>
+
+                    <!-- Botón toggler -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- Contenido colapsable -->
+                    <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+                        <!-- Quitamos me-auto y usamos mx-auto para centrar -->
+                        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="../index.html">Inicio</a>
+                            </li>
+
+                            <!-- Dropdown Metodologías -->
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Metodologías
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="../views/SCRUM.html">SCRUM</a></li>
+                                    <li><a class="dropdown-item" href="../views/DAS.html">DAS</a></li>
+                                    <li><a class="dropdown-item" href="../views/FDD.html">FDD</a></li>
+                                    <li><a class="dropdown-item" href="../views/MDSD.html">MDSD</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="../views/EXITOS.html">Éxitos</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+    </div>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        <section class="row py-5 px-5">
+            <section class="col-6">
+                <h2 class="text-center">¿Qué es?</h2>
+                <p>
+                    FDD significa Feature-Driven Development (Desarrollo Guiado por Funcionalidades) y es una
+                    metodología ágil que organiza el desarrollo de software en torno a la entrega de características
+                    funcionales de forma incremental. Se centra en la creación de un modelo de dominio general, la
+                    identificación de características prioritarias, y luego sigue procesos específicos para diseñar y
+                    crear cada funcionalidad, con el objetivo de producir software que sea útil para el cliente y fácil
+                    de rastrear.
+                </p>
+            </section>
+            <section class="col-6 text-center">
+                <h2 class="text-center">FDD</h2>
+                <img src="https://www.sydle.com/blog/assets/post/ciclo-pdca-61ba2a15876cf6271d556be9/etapas-ciclo-bpm.png?w=960"
+                    alt="Imagen FDD" width="250" height="250">
+            </section>
+        </section>
+
+        <div class="row align-items-md-stretch">
+            <!-- Columna Principios -->
+            <div class="col-md-6">
+                <div class="h-100 p-5 bg-body-tertiary border rounded-3">
+                    <h2 class="text-center">Características de la metodología</h2>
+                    <h2 class="text-center">FDD</h2>
+                    <p>
+                        La metodología FDD (Desarrollo Basado en Características) se caracteriza por ser un proceso
+                        iterativo y estructurado, centrado en la entrega de funcionalidades al cliente de forma
+                        incremental. Sus características clave incluyen un proceso de cinco fases bien definidas
+                    </p>
+
+                    <div class="text-center">
+                        <!-- Botón modal -->
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#principiosModal">
+                            Conocer más sobre sus características
+                        </button>
+                    </div>
+
+                    <!-- Modal -->
+                    <div class="modal fade" id="principiosModal" tabindex="-1" aria-labelledby="principiosModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+
+                                <!-- Encabezado del modal -->
+                                <div class="modal-header">
+                                    <h5 class="modal-title text-dark" id="principiosModalLabel">Características de FDD
+                                    </h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Cerrar"></button>
+                                </div>
+
+                                <!-- Cuerpo del modal -->
+                                <div class="modal-body text-dark">
+                                    <ul>
+                                        <li><strong>Desarrollo por características:</strong> El proyecto se divide en
+                                            características pequeñas y útiles desde la perspectiva del cliente.</li>
+                                        <li><strong>Modelo de diseño:</strong> Comienza con la construcción de un modelo
+                                            general del dominio del sistema para entender el panorama completo.</li>
+                                        <li><strong>Fases de trabajo específicas:</strong> Incluye fases muy concretas y
+                                            cortas para cada funcionalidad, como diseño, desarrollo, inspección y
+                                            promoción a compilación.</li>
+                                        <li><strong>Iterativo e incremental:</strong> Entrega software que funciona en
+                                            iteraciones cortas (a veces de 2 a 10 días) y se adapta a las necesidades
+                                            del cliente.</li>
+                                        <li><strong>Escalable:</strong> Se adapta bien a equipos grandes y proyectos de
+                                            larga duración debido a su estructura clara.</li>
+                                        <li><strong>Planificación detallada:</strong> Se realiza una planificación
+                                            minuciosa para cada característica, incluyendo la asignación de tareas y
+                                            estimación de tiempos.</li>
+                                    </ul>
+                                </div>
+
+
+                                <!-- Pie del modal -->
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary"
+                                        data-bs-dismiss="modal">Cerrar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bootstrap JS al final del body -->
+                    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+                </div>
+            </div>
+            <!-- Columna Historia -->
+            <div class="col-md-6">
+                <div class="h-100 p-5 text-bg-dark rounded-3">
+                    <h2 class="text-center">Historia</h2>
+                    <p>
+                        La Feature Driven Development (FDD), o Desarrollo Impulsado por Características, es una de las
+                        metodologías ágiles más interesantes porque, a diferencia de otras que nacieron en pequeñas
+                        startups o equipos teóricos, esta nació en una crisis corporativa real y de gran escala.
+                    </p>
+
+                    <div class="text-center">
+                        <!-- Botón modal -->
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#historiaModal">
+                            Ver historia completa.
+                        </button>
+                    </div>
+
+                    <!-- Modal -->
+                    <div class="modal fade" id="historiaModal" tabindex="-1" aria-labelledby="historiaModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+
+
+                                <!-- Encabezado del modal -->
+                                <div class="modal-header text-dark">
+                                    <h5 class="modal-title" id="historiaModalLabel">Historia de FDD</h5>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Cerrar"></button>
+                                </div>
+
+
+                                <!-- Cuerpo del modal -->
+                                <div class="modal-body text-dark">
+                                    <ul>
+                                        <li><strong>1997:</strong> Jeff De Luca crea el método para salvar un proyecto
+                                            bancario fallido en Singapur.
+                                        </li>
+
+                                        <li><strong>1999:</strong> Aparece descrita en el libro <em>Java Modeling in
+                                                Color with UML.</em></li>
+
+                                        <li><strong>2001:</strong> FDD es reconocida como una de las metodologías que
+                                            conforman el movimiento ágil original.
+
+                                        <li><strong>2002:</strong> Se publica la guía definitiva de <em>Palmer y
+                                                Felsing.</em></li>
+                                    </ul>
+                                </div>
+
+                                <!-- Pie del modal -->
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary"
+                                        data-bs-dismiss="modal">Cerrar</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <footer class="py-5 text-center text-body-secondary bg-body-tertiary">
+                <p class="mb-1">
+                    <strong>&copy; SCRUMVERSO, 2025</strong>
+                </p>
+                <p class="mb-2">
+                    El espacio donde las metodologías ágiles se convierten en prácticas claras, útiles y aplicables.
+                </p>
+                <p class="mb-0">
+                    Bogar Reyes, Jorge Martínez, Iván Silveira y Eduardo Sánchez
+                </p>
+                <p class="mb-0"><a href="#">Volver al Inicio</a></p>
+                <p class="mb-0"><a href="../views/REFERENCIAS.html">Referencias</a></p>
+            </footer>
+    </main>
+    <script src="../assets/dist/js/bootstrap.bundle.min.js" class="astro-vvvwv3sm"></script>
+</body>
+
+</html>

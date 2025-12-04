@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en" data-bs-theme="auto">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="" />
+  <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors" />
+  <meta name="generator" content="Astro v5.13.2" />
+  <title>SCRUMVERSO</title>
+  <link rel="canonical" href="https://getbootstrap.com/docs/5.3/examples/blog/" />
+  <script src="assets_inicio/js/color-modes.js"></script>
+  <link href="assets_inicio/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <meta name="theme-color" content="#712cf9" />
+  <link href="https://fonts.googleapis.com/css?family=Playfair+Display:700,900&display=swap" rel="stylesheet" />
+  <link href="css/blog.css" rel="stylesheet" />
+  <style>
+    .bd-placeholder-img {
+      font-size: 1.125rem;
+      text-anchor: middle;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      user-select: none;
+    }
+
+    @media (min-width: 768px) {
+      .bd-placeholder-img-lg {
+        font-size: 3.5rem;
+      }
+    }
+
+    .b-example-divider {
+      width: 100%;
+      height: 3rem;
+      background-color: #0000001a;
+      border: solid rgba(0, 0, 0, 0.15);
+      border-width: 1px 0;
+      box-shadow:
+        inset 0 0.5em 1.5em #0000001a,
+        inset 0 0.125em 0.5em #00000026;
+    }
+
+    .b-example-vr {
+      flex-shrink: 0;
+      width: 1.5rem;
+      height: 100vh;
+    }
+
+    .bi {
+      vertical-align: -0.125em;
+      fill: currentColor;
+    }
+
+    .nav-scroller {
+      position: relative;
+      z-index: 2;
+      height: 2.75rem;
+      overflow-y: hidden;
+    }
+
+    .nav-scroller .nav {
+      display: flex;
+      flex-wrap: nowrap;
+      padding-bottom: 1rem;
+      margin-top: -1px;
+      overflow-x: auto;
+      text-align: center;
+      white-space: nowrap;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .btn-bd-primary {
+      --bd-violet-bg: #712cf9;
+      --bd-violet-rgb: 112.520718, 44.062154, 249.437846;
+      --bs-btn-font-weight: 600;
+      --bs-btn-color: var(--bs-white);
+      --bs-btn-bg: var(--bd-violet-bg);
+      --bs-btn-border-color: var(--bd-violet-bg);
+      --bs-btn-hover-color: var(--bs-white);
+      --bs-btn-hover-bg: #6528e0;
+      --bs-btn-hover-border-color: #6528e0;
+      --bs-btn-focus-shadow-rgb: var(--bd-violet-rgb);
+      --bs-btn-active-color: var(--bs-btn-hover-color);
+      --bs-btn-active-bg: #5a23c8;
+      --bs-btn-active-border-color: #5a23c8;
+    }
+
+    .bd-mode-toggle {
+      z-index: 1500;
+    }
+
+    .bd-mode-toggle .bi {
+      width: 1em;
+      height: 1em;
+    }
+
+    .bd-mode-toggle .dropdown-menu .active .bi {
+      display: block !important;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <!-- Navbar -->
+      <nav class="navbar navbar-expand-lg navbar-auto bg-auto border-bottom m-0">
+        <!-- Usamos container-fluid con flexbox centrado -->
+        <div class="container-fluid d-flex justify-content-center">
+
+          <!-- Logo -->
+          <a class="navbar-brand d-flex align-items-center mx-3" href="index.html">
+            <img
+              src="https://static.vecteezy.com/system/resources/previews/029/345/611/non_2x/beyond-the-horizo-emerging-tech-icon-vector.jpg"
+              alt="Logo" width="40" height="40" class="me-2">
+            <span class="fs-4">SCRUMVERSO</span>
+          </a>
+
+          <!-- Botón toggler -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+            aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <!-- Contenido colapsable -->
+          <div class="collapse navbar-collapse justify-content-center" id="navbarSupportedContent">
+            <!-- Quitamos me-auto y usamos mx-auto para centrar -->
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+              </li>
+
+              <!-- Dropdown Metodologías -->
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Metodologías
+                </a>
+                <ul class="dropdown-menu">
+                  <li><a class="dropdown-item" href="views/SCRUM.html">SCRUM</a></li>
+                  <li><a class="dropdown-item" href="views/DAS.html">DAS</a></li>
+                  <li><a class="dropdown-item" href="views/FDD.html">FDD</a></li>
+                  <li><a class="dropdown-item" href="views/MDSD.html">MDSD</a></li>
+                </ul>
+              </li>
+
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="views/EXITOS.html">Éxitos</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+  </div>
+  <main class="container">
+    <div class="p-4 p-md-5 mb-4 rounded text-body-emphasis bg-body-secondary text-center">
+      <div class="col-12 px-0">
+        <h1 class="display-4 fst-italic">
+          Metodologías Ágiles
+        </h1>
+        <p class="lead my-3">
+          Para que la información sea accesible y útil, hemos estructurado el contenido de la siguiente manera:
+          <br><br>
+          <strong>Enfoque Práctico:</strong> Desglosamos cada metodología a través de sus valores, reglas y prácticas
+          concretas,
+          mostrando no solo la filosofía, sino el "cómo" se aplica en el día a día.
+          <br><br>
+          <strong>Claridad y Síntesis:</strong> Utilizamos un lenguaje claro, resúmenes concisos y puntos clave para
+          facilitar la
+          comprensión de conceptos complejos, como los eventos de Scrum o las prácticas de XP.
+          <br><br>
+          <strong>Perspectiva Académica:</strong> Compartimos esta información con el rigor y la precisión
+          que se espera de futuros profesionales del sector.
+          <br><br>
+          Esperamos que este recurso te sea tan útil para aprender como lo ha sido para nosotros crearlo.
+        </p>
+        <p class="lead mb-0">
+          <a href="#" class="text-body-emphasis fw-bold"></a>
+        </p>
+      </div>
+    </div>
+    <div class="row mb-2">
+      <div class="col-md-6">
+        <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+          <div class="col p-4 d-flex flex-column position-static">
+            <h3 class="mb-0">Metodologías</h3>
+            <p class="card-text mb-auto">
+              En este artículo, exploramos las metodologías ágiles más populares,
+              incluyendo Scrum, MDSD, DAS, FDD y XP.
+            </p>
+          </div>
+          <div class="col-auto d-none d-lg-block">
+            <img
+              src="https://media.licdn.com/dms/image/v2/C4E12AQFK7iYmqhsCOQ/article-cover_image-shrink_720_1280/article-cover_image-shrink_720_1280/0/1588109952402?e=2147483647&v=beta&t=7yNTzwJUQD0uM52lp-ixniKROPh5LqMORiekU0Y6Ibk"
+              alt="Miniatura metodologías ágiles" class="img-fluid rounded" style="width:250px; height:250px;">
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="row g-0 border rounded overflow-hidden flex-md-row mb-4 shadow-sm h-md-250 position-relative">
+
+          <!-- Texto principal -->
+          <div class="col p-4 d-flex flex-column position-static">
+            <h3 class="mb-0">Casos de éxito</h3>
+            <p class="mb-auto">
+              En este artículo, exploramos casos de éxito de empresas que han implementado metodologías ágiles,
+              destacando sus beneficios y resultados.
+            </p>
+            <a href="#" class="icon-link gap-1 icon-link-hover stretched-link">
+              <svg class="bi" aria-hidden="true">
+                <use xlink:href="#chevron-right"></use>
+              </svg>
+            </a>
+          </div>
+
+          <div class="col-auto d-none d-lg-block">
+            <img
+              src="https://www.shutterstock.com/image-vector/success-step-concept-stairway-achieve-600nw-2349903799.jpg"
+              alt="Miniatura casos de éxito" class="img-fluid rounded" style="height:250px; width:200px;">
+          </div>
+
+        </div>
+      </div>
+
+      <div class="row g-5">
+        <div class="col-md-8">
+          <h3 class="pb-4 mb-4 fst-italic border-bottom">Otros datos</h3>
+          <article class="blog-post">
+            <h2 class="display-5 link-body-emphasis mb-1">¿Por qué hacemos esto?</h2>
+            <p class="blog-post-meta">
+              Octubre 15, 2025 <a href="#"></a>
+            </p>
+            <p>
+              Somos un equipo de cuatro entusiastas del desarrollo de software, unidos por la
+              convicción de que la elección de la metodología correcta es el cimiento de
+              cualquier proyecto exitoso. Creamos este espacio para desmitificar, comparar y
+              profundizar en las prácticas que dan forma al futuro de la ingeniería de software.
+            </p>
+            <p>
+              Queremos convertirnos en tu recurso de referencia claro y práctico para comprender a fondo
+              metodologías como Scrum, Kanban, XP, Cascada y más, ayudando a la comunidad a
+              construir software de mayor calidad y de manera más eficiente.
+            </p>
+            <hr>
+            <h2>¿Qué es una metodología ágil?</h2>
+            <p>
+              Por definición, las metodologías ágiles son aquellas que permiten adaptar la forma de trabajo
+              a las condiciones del proyecto, consiguiendo flexibilidad e inmediatez en la respuesta para
+              amoldar el proyecto y su desarrollo a las circunstancias específicas del entorno.
+              <br><br>
+              En esencia, las empresas que apuestan por estas metodologías logran gestionar sus proyectos de
+              forma flexible, autónoma y eficaz, reduciendo los costes e incrementando su productividad.
+            </p>
+            <hr>
+            <h3>Beneficios de utilizar una metodología ágil</h3>
+            <p>
+              Las metodologías ágiles ofrecen numerosos beneficios, centrándose en la flexibilidad, la
+              colaboración y la entrega continua de valor. Estas ventajas ayudan a las organizaciones a
+              responder rápidamente a los cambios del mercado y a las necesidades de los clientes.
+            </p>
+            <ul>
+              <li><strong>Mayor adaptabilidad y flexibilidad:</strong> La capacidad de adaptarse y responder a los
+                cambios en
+                los requisitos del proyecto sin incurrir en grandes costos es una de las ventajas más importantes
+                de las metodologías ágiles.</li>
+
+              <li><strong>Entrega temprana y continua de valor:</strong> Al dividir el trabajo en fases o iteraciones
+                cortas
+                (como en Scrum o Kanban), se entregan incrementos del producto de forma frecuente, permitiendo a
+                los clientes ver el progreso y obtener valor antes.</li>
+
+              <li><strong>Mayor satisfacción del cliente:</strong> El cliente está involucrado durante todo el proceso,
+                proporcionando retroalimentación constante. Este enfoque centrado en el cliente garantiza que el
+                producto final cumpla o supere sus expectativas.</li>
+
+              <li><strong>Mejora de la calidad del producto:</strong> La evaluación continua y las pruebas integradas en
+                cada
+                iteración ayudan a identificar y solucionar problemas a tiempo, lo que conduce a un producto final
+                de mayor calidad.</li>
+
+              <li><strong>Mayor transparencia:</strong> Permite una visión clara del flujo de trabajo y del progreso del
+                proyecto
+                para todos los miembros del equipo y las partes interesadas, facilitando la identificación temprana
+                de problemas y riesgos.</li>
+
+              <li><strong>Colaboración y comunicación mejoradas:</strong> Fomenta el trabajo en equipo y la comunicación
+                constante
+                entre los miembros del equipo y con el cliente, rompiendo los silos departamentales.</li>
+
+              <li><strong>Optimización de recursos y reducción de riesgos:</strong> Al planificar y estimar de forma más
+                precisa en
+                ciclos cortos, se minimizan los riesgos del proyecto y se optimizan los recursos, evitando el
+                desperdicio.</li>
+
+              <li><strong>Aumento de la productividad y eficiencia:</strong> Los equipos tienen mayor libertad para
+                tomar decisiones
+                conjuntas y enfocarse en las tareas más valiosas, lo que mejora la moral y la motivación,
+                incrementando la productividad general.</li>
+            </ul>
+            <hr>
+
+            <h2>Precursores y Orígenes (Décadas de 1950 a 1990)</h2>
+            <p>
+              Aunque el término "ágil" surgió en 2001, sus conceptos fundamentales se gestaron mucho antes:
+            </p>
+            <ul>
+              <li>
+                <strong>Manufactura Ajustada (Lean Manufacturing):</strong> Muchos principios ágiles tienen raíces en el
+                <a href="https://youtu.be/dFH9YXvum0A?si=ai5pfI6IbftO-b58">Toyota Production System</a>,
+                desarrollado entre 1946 y 1975, que buscaba la eficiencia y la
+                mejora continua en la producción.
+              </li>
+              <li>
+                <strong>Desarrollo Iterativo e Incremental:</strong> Ya en 1958, la NASA empleó una metodología
+                iterativa
+                e incremental para el proyecto Mercury, adaptándose a los cambios y aprendiendo en cada
+                fase.
+              </li>
+              <li>
+                <strong>Surgimiento de Métodos Específicos:</strong> En la década de 1990 surgieron métodos de
+                desarrollo
+                de software como Scrum, Extreme Programming (XP) y Feature-Driven Development (FDD), que compartían
+                características clave como la colaboración, la entrega incremental y la adaptación continua.
+              </li>
+              <li>
+                <strong>Programación Extrema (XP):</strong> Kent Beck fue uno de los pioneros y cocreador de XP,
+                que enfatizaba la entrega frecuente de software y la colaboración constante.
+              </li>
+              <li>
+                <strong>Otros métodos:</strong> En este período también aparecieron enfoques como DSDM (Dynamic Systems
+                Development Method),
+                ASD (Adaptive Software Development) y FDD (Feature-Driven Development), que aportaron nuevas prácticas
+                al desarrollo ágil.
+              </li>
+            </ul>
+            <hr>
+
+            <h2>Su importancia</h2>
+            <p>
+              La importancia de las metodologías ágiles radica en que abordan directamente los desafíos
+              del entorno empresarial y tecnológico moderno, caracterizado por ser volátil, incierto
+              y en constante cambio.
+            </p>
+
+            <h5>1. Respuesta rápida a un mercado cambiante</h5>
+            <p>
+              En el mundo actual, las necesidades de los clientes y las condiciones del mercado pueden
+              cambiar rápidamente. Las metodologías ágiles permiten a las empresas pivotar y ajustar la
+              dirección del proyecto sin tener que empezar de nuevo, asegurando que el producto final
+              siga siendo relevante en el momento de su lanzamiento.
+            </p>
+
+            <h5>2. Reducción del riesgo de fracaso</h5>
+            <p>
+              Los métodos tradicionales en cascada a menudo implican años de desarrollo antes de que
+              el cliente vea el producto final. Esto conlleva un alto riesgo de que el producto no satisfaga
+              las necesidades reales del mercado. Al entregar software funcional en ciclos cortos (cada
+              2 a 4 semanas), los equipos ágiles obtienen retroalimentación temprana y mitigan el riesgo de
+              construir algo que nadie quiere.
+            </p>
+
+            <h5>3. Foco en el valor y el retorno de inversión (ROI)</h5>
+            <p>
+              Agile prioriza las funciones o características del producto que aportan el mayor valor al
+              cliente. Esto asegura que los recursos se inviertan en lo que más importa, maximizando el
+              retorno de la inversión desde las primeras etapas del desarrollo.
+            </p>
+
+            <h5>4. Mejora de la calidad y la transparencia</h5>
+            <p>
+              La importancia de Agile también reside en sus prácticas de ingeniería integradas, como las
+              pruebas continuas y la integración frecuente. Esto no solo mejora la calidad del producto
+              final, sino que también hace que el proceso sea transparente para todas las partes interesadas,
+              generando confianza y visibilidad sobre el progreso real.
+            </p>
+
+            <h5>5. Empoderamiento del equipo y mayor moral</h5>
+            <p>
+              Los equipos ágiles son autoorganizados y multifuncionales, lo que significa que tienen la
+              autonomía para tomar decisiones sobre cómo realizar mejor su trabajo. Esto empodera a los
+              integrantes, aumenta su motivación y conduce a una mayor productividad, además de generar
+              un entorno de trabajo más satisfactorio.
+            </p>
+            <hr>
+          </article>
+
+        </div>
+        <div class="col-md-4">
+          <div class="position-sticky" style="top: 2rem">
+            <div class="p-4 mb-3 bg-body-tertiary rounded">
+              <h4 class="fst-italic text-center">Vision</h4>
+              <p class="mb-0 text-center">
+                Convertirnos en tu recurso de referencia claro
+                y práctico para comprender a fondo metodologías como Scrum, Kanban,
+                XP, Cascada y más, ayudando a la comunidad a construir software de mayor
+                calidad y de manera más eficiente.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+  </main>
+  <footer class="py-5 text-center text-body-secondary bg-body-tertiary">
+    <p class="mb-1">
+      <strong>&copy; SCRUMVERSO, 2025</strong>
+    </p>
+    <p class="mb-2">
+      El espacio donde las metodologías ágiles se convierten en prácticas claras, útiles y aplicables.
+    </p>
+    <p class="mb-0">
+      Bogar Reyes, Jorge Martínez, Iván Silveira y Eduardo Sánchez
+    </p>
+    <p class="mb-0"><a href="#">Volver al Inicio</a></p>
+    <p class="mb-0"><a href="views/REFERENCIAS.html">Referencias</a></p>
+  </footer>
+  <script src="assets_inicio/dist/js/bootstrap.bundle.min.js" class="astro-vvvwv3sm"></script>
+</body>
+
+</html>
