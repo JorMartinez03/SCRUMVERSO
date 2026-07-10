@@ -172,19 +172,6 @@ https://jormartinez03.github.io/SCRUMVERSO/
 
 ---
 
-## Vista Previa del Sitio
-
-### Pagina Principal
-![Pagina Principal](https://via.placeholder.com/800x400/712cf9/ffffff?text=SCRUMVERSO+-+Pagina+Principal)
-
-### Metodologias
-![Metodologias](https://via.placeholder.com/800x400/6528e0/ffffff?text=Metodologias+Agiles)
-
-### Casos de Exito
-![Casos de Exito](https://via.placeholder.com/800x400/5a23c8/ffffff?text=Casos+de+Exito)
-
----
-
 ## Tecnologias Utilizadas
 
 | Tecnologia | Version | Descripcion |
